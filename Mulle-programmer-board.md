@@ -14,10 +14,10 @@ The Mulle programmer board provides pin headers for all pins on the expansion po
 
 Quick outline:
 
-* Start OpenOCD
-* Use GDB to connect to the OpenOCD server
-* Load the binary via GDB's `load` command
-* Run/debug/whatever using GDB
+1. Start OpenOCD
+2. Use GDB to connect to the OpenOCD server
+3. Load the binary via GDB's `load` command
+4. Run/debug/whatever using GDB
 
 ### Powering the JTAG interface
 
