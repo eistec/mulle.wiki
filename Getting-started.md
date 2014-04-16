@@ -4,8 +4,8 @@ See https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded
 
 ## Gentoo
 
-`emerge crossdev`
-`crossdev -t arm-none-eabi -s4`
+    emerge crossdev
+    crossdev -t arm-none-eabi -s4
 
 In order to get a complete thumb2 newlib with proper softfloat support it is necessary to modify the default multilib specification of gcc. 
 Place the following patch in `/etc/portage/patches/cross-arm-none-eabi/gcc/`
@@ -14,7 +14,29 @@ Place the following patch in `/etc/portage/patches/cross-arm-none-eabi/gcc/`
 
 # Installing OpenOCD
 
+## Ubuntu
+
+OpenOCD is available in the Ubuntu repositories. Open a terminal and type:
+
+    sudo apt-get install openocd
+
+## Gentoo
+
+OpenOCD is available in the Gentoo repositories as `dev-embedded/openocd`, it is only available in the unstable arch. Add `dev-embedded/openocd` to `package.keywords` and make sure the `ftdi` USE flag is enabled.
+
+    mkdir -p /etc/portage/package.keywords
+    mkdir -p /etc/portage/package.use
+    echo "dev-embedded/openocd" >> /etc/portage/package.keywords/openocd
+    echo "dev-embedded/openocd ftdi" >> /etc/portage/package.use/openocd
+    emerge -av openocd
+
 # Connecting the Mulle
+
+## Power through USB
+
+Connect a jumper over the pins VUSB and VCHR near the USB connector on the programmer board, as shown below:
+
+*TODO: Insert image*
 
 # Building a simple LED blinker
 
