@@ -36,7 +36,7 @@ OpenOCD is available in the Gentoo repositories as `dev-embedded/openocd`, it is
 
 Connect a jumper over the pins VUSB and VCHR near the USB connector on the programmer board, as shown below:
 
-*TODO: Insert image*
+![VUSB jumper position](https://raw.githubusercontent.com/eistec/mulle/develop/wiki-images/programmer-board-vusb-vchr.jpg)
 
 # Building a simple LED blinker
 
