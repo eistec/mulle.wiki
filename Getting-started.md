@@ -2,6 +2,12 @@
 ## Ubuntu
 See https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded
 
+This should be all that is needed for a cross toolchain (untested):
+
+    sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
+    sudo apt-get update
+    sudo apt-get install gcc-arm-none-eabi
+
 ## Gentoo
 
     emerge crossdev
