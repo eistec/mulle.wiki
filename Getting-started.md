@@ -10,7 +10,7 @@ See https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded
 In order to get a complete thumb2 newlib with proper softfloat support it is necessary to modify the default multilib specification of gcc. 
 Place the following patch in `/etc/portage/patches/cross-arm-none-eabi/gcc/`
 
-**TODO: Attach patch.**
+https://raw.githubusercontent.com/eistec/mulle/develop/toolchain/arm-none-eabi-gcc-cortex-multilib.patch
 
 # Installing OpenOCD
 
