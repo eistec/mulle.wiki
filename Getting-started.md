@@ -36,6 +36,21 @@ OpenOCD is available in the Gentoo repositories as `dev-embedded/openocd`, it is
     echo "dev-embedded/openocd ftdi" >> /etc/portage/package.use/openocd
     emerge -av openocd
 
+# Installing GDB
+
+## Ubuntu
+
+Install arm-none-eabi-gdb from the cross toolchain PPA (Follow the instructions above)
+
+    sudo apt-get install gdb-arm-none-eabi
+
+## Gentoo
+
+Either build a multitarget gdb binary with `USE=multitarget` or install arm-none-eabi-gdb using crossdev
+
+    [follow the instructions above to build a cross toolchain]
+    emerge -av cross-arm-none-eabi/gdb
+
 # Connecting the Mulle
 
 The Mulle should be placed in the Mulle expansion socket on the programming board. The ends of the connector is marked with the pin numbers on both the Mulle and the programmer board. If the Mulle is inserted the wrong way the pinout is designed so that the reset signal will be kept asserted on the Mulle to avoid accidental shorts.
