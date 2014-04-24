@@ -87,11 +87,26 @@ In another terminal:
 
     arm-none-eabi-gdb -x path/to/mulle/gdb/mulle-arch.gdb my-program.mulle
 
+To connect to OpenOCD from the GDB command prompt:
+
+    tar ext :3333
+
 In a third terminal:
 
     minicom -D /dev/ttyUSB0
 
 To get proper newlines in minicom, press `ctrl+a` followed by `w`, then `ctrl+a` `u`.
+
+In the GDB window:
+
+* `load` - loads the program binary into the Mulle CPU flash.
+* `c` - continue the program execution
+* `bt` - print a backtrace.
+* `ctrl+c` (when running) - stop program execution.
+* `mon help` - list all OpenOCD-specific commands.
+* `mon [command]` - send [command] to OpenOCD. See OpenOCD manual for further information.
+
+See also: http://www.stanford.edu/class/cs107/other/gdbrefcard.pdf
 
 # Using GDB to step through a program
 
