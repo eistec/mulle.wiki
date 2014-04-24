@@ -77,6 +77,22 @@ A simple test program is found in `mulle/minimal/leds/`
 
 # Running the LED blinker
 
+WIP, just some quick reminders
+
+In a terminal:
+
+    openocd -f path/to/mulle/openocd/mulle.cfg
+
+In another terminal:
+
+    arm-none-eabi-gdb -x path/to/mulle/gdb/mulle-arch.gdb my-program.mulle
+
+In a third terminal:
+
+    minicom -D /dev/ttyUSB0
+
+To get proper newlines in minicom, press `ctrl+a` followed by `w`, then `ctrl+a` `u`.
+
 # Using GDB to step through a program
 
 # Building a more complex program (Contiki examples)
