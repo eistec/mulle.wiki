@@ -112,4 +112,25 @@ See also: http://www.stanford.edu/class/cs107/other/gdbrefcard.pdf
 
 # Building a more complex program (Contiki examples)
 
+
+
 # Reading serial port debug output using minicom
+
+Minicom is a serial terminal program that can be used to view the output from the serial port (UART) on the Mulle.
+
+First, the jumpers on the TX/RX pins must be connected in order to connect the Mulle UART pins to the Programmer board's USB chip.
+
+_TODO: Add figure displaying which jumpers_
+
+In order to get Minicom to behave a little better with regard to line breaks and wrapping long lines, put the following in a file named `~/.minirc.dfl`:
+
+    pu backspace        BS
+    pu rtscts           No
+    pu linewrap         Yes 
+    pu addcarreturn     Yes 
+
+To start minicom, you need to specify the serial port device (usually /dev/ttyUSB0, but could different depending on number of connected serial USB adapters and the Linux kernel):
+
+    minicom -D /dev/ttyUSB0
+
+press `ctrl+a`, `x` to exit Minicom.
