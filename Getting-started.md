@@ -112,6 +112,21 @@ See also: http://www.stanford.edu/class/cs107/other/gdbrefcard.pdf
 
 # Building a more complex program (Contiki examples)
 
+The Mulle platform is not (yet!, 2014-06-10) part of the official Contiki distribution, therefore we need to download Eistec's own Mulle fork of Contiki. The Eistec repository is located at https://github.com/eistec/contiki
+
+First, download the sources:
+
+    git clone https://github.com/eistec/contiki contiki-mulle
+
+Check out the correct branch
+
+    cd mulle-contiki
+    git checkout -t origin/mulle-2-7
+
+the clone might already be at the correct branch, the following error can be safely ignored:
+
+    fatal: A branch named 'mulle-2-7' already exists.
+
 
 
 # Reading serial port debug output using minicom
