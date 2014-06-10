@@ -118,16 +118,15 @@ First, download the sources:
 
     git clone https://github.com/eistec/contiki contiki-mulle
 
-Check out the correct branch
+Check out the correct branch locally, this should be performed the first time cloning the repository.
 
     cd mulle-contiki
-    git checkout -t origin/mulle-2-7
+    git branch -t mulle-2-7 origin/mulle-2-7
+    git checkout mulle-2-7
 
-the clone might already be at the correct branch, the following error can be safely ignored:
+the clone might already have a copy of the correct branch, the following error can be safely ignored:
 
     fatal: A branch named 'mulle-2-7' already exists.
-
-
 
 # Reading serial port debug output using minicom
 
