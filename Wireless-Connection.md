@@ -1,1 +1,42 @@
-...
+The RPL Border Router acts as the gateway between the Mulle network and the rest of the internet.
+
+First build and load the rpl-border-router example:
+
+    cd path/to/contiki-mulle/examples/ipv6/rpl-border-router
+    make TARGET=mulle savetarget
+    make
+    make upload
+
+Exit GDB, then reset the border router board using the button on the programmer board to start the RPL Border Router.
+
+Next we need to build a program that can set up the point to point device on the Linux side and communicate with the border router using the SLIP protocol
+
+    cd path/to/contiki-mulle/tools
+    make tunslip6
+
+Start the program using `sudo` since we need to modify routing tables and create new virtual network devices.
+
+    ./tunslip6 -t tun1 -B 115200 -s /dev/ttyUSB0 fdfd::ff/64
+
+The ttyUSB0 device number might change depending on other USB devices connected at the same time.
+
+If everything is working correctly it should be possible to ping both the computer and the border router.
+
+Ping the local interface:
+
+    ping6 fdfd::ff
+
+After a few seconds, press ctrl+c to exit. If there are no replies then the tunslip6 application is not working properly.
+
+Ping the border router:
+
+    ping6 fdfd::xxxx:xxxx:xxxx:xxxx
+
+The `xxxx` must be replaced by the proper address. Each Mulle has its own unique address, the address is printed to the serial port during start up, press reset and watch the tunslip6 window to see the address in the boot text.
+
+It should be possible to access the border router using a web browser, type
+
+    http://[fdfd::xxxx:xxxx:xxxx:xxxx]
+
+into the address field, note the brackets used to indicate ipv6 IP addresses in URLs instead of port numbers.
+Both should respond if the tunslip
