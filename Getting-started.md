@@ -161,6 +161,14 @@ Open a new terminal window and start OpenOCD for communicating with the Mulle pr
 
     openocd -f path/to/mulle/openocd/mulle.cfg
 
+We have a special Makefile target in Contiki for uploading the finished binary to the Mulle:
+
+    make upload
+
+The Makefile will start GDB, connect to the default OpenOCD port, reset the target, and upload the binary.
+
+After the upload is finished the target needs to be reset again, type `mon reset halt`, followed by `c`, at the GDB prompt.
+
 # Reading serial port debug output using minicom
 
 Minicom is a serial terminal program that can be used to view the output from the serial port (UART) on the Mulle.
