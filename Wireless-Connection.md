@@ -1,4 +1,4 @@
-The RPL Border Router acts as the gateway between the Mulle network and the rest of the internet.
+The RPL border router acts as the gateway between the Mulle network and the rest of the internet.
 
 First build and load the rpl-border-router example:
 
