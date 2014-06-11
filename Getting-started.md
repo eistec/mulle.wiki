@@ -114,6 +114,8 @@ See also: http://www.stanford.edu/class/cs107/other/gdbrefcard.pdf
 
 The Mulle platform is not (yet!, 2014-06-10) part of the official Contiki distribution, therefore we need to download Eistec's own Mulle fork of Contiki. The Eistec repository is located at https://github.com/eistec/contiki
 
+## Downloading the Contiki sources
+
 First, download the sources:
 
     git clone https://github.com/eistec/contiki contiki-mulle
@@ -127,6 +129,37 @@ Check out the correct branch locally, this should be performed the first time cl
 the clone might already have a copy of the correct branch, the following error can be safely ignored:
 
     fatal: A branch named 'mulle-2-7' already exists.
+
+## Building the example
+
+We will build a simple example that polls the accelerometer on the Mulle board and prints the raw values to the serial port terminal.
+
+First, find the example code:
+
+    cd examples/lis3dh-poll
+
+Tell the Contiki build system that we want to build for the Mulle platform:
+
+    make TARGET=mulle savetarget
+
+The above command will save the target as the default for the current project (directory), we will need to do the same thing in every example before we build them for the first time.
+
+Build the code:
+
+    make
+
+If all has gone well, near the end we will see a summary of the size of the built binary:
+
+           33216 bytes in ROM
+            3136 bytes in RAM
+
+## Uploading the binary to the target
+
+Once we have a binary we need a way to copy it from our development system to the Mulle board.
+
+Open a new terminal window and start OpenOCD for communicating with the Mulle programmer board:
+
+    openocd -f path/to/mulle/openocd/mulle.cfg
 
 # Reading serial port debug output using minicom
 
