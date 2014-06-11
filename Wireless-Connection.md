@@ -39,4 +39,5 @@ It should be possible to access the border router using a web browser, type
     http://[fdfd::xxxx:xxxx:xxxx:xxxx]
 
 into the address field, note the brackets used to indicate ipv6 IP addresses in URLs instead of port numbers.
-Both should respond if the tunslip
+
+The RPL border router will show all detected wireless nodes on the page.
