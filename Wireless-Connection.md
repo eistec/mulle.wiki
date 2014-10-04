@@ -30,14 +30,16 @@ After a few seconds, press ctrl+c to exit. If there are no replies then the tuns
 
 Ping the border router:
 
-    ping6 fdfd::xxxx:xxxx:xxxx:xxxx
+    ping6 fdfd::1
 
-The `xxxx` must be replaced by the proper address. Each Mulle has its own unique address, the address is printed to the serial port during start up, press reset and watch the tunslip6 window to see the address in the boot text.
+The  border router application is built with hard-coded address `fdfd::1`. For normal applications (sensor nodes), each Mulle has its own unique address, the address is printed to the serial port during start up, but it may also be seen from the border router's web interface.
 
 It should be possible to access the border router using a web browser, type
 
-    http://[fdfd::xxxx:xxxx:xxxx:xxxx]
+    http://[fdfd::1]
 
-into the address field, note the brackets used to indicate ipv6 IP addresses in URLs instead of port numbers.
+into the address field, note the brackets used to indicate IPv6 addresses in URLs, it is necessary in order to prevent the web browser from misinterpreting the `:1` as a port number.
 
-The RPL border router will show all detected wireless nodes on the page.
+The RPL border router will show all detected wireless nodes on the page:
+
+    [example here]
