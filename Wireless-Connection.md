@@ -42,4 +42,7 @@ into the address field, note the brackets used to indicate IPv6 addresses in URL
 
 The RPL border router will show all detected wireless nodes on the page:
 
-    [example here]
+    Neighbors
+     fe80::454e:4628:1340:3700
+    Routes
+     fdfd::454e:4628:1340:3700/128 (via fe80::454e:4628:1340:3700) 16711329s
