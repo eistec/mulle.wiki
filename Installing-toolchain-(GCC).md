@@ -18,6 +18,10 @@ Install arm-none-eabi-gdb from the cross toolchain PPA (Install GCC according to
 
     sudo apt-get install gdb-arm-none-eabi
 
+## Ubuntu utopic 14.10
+
+Currently unsupported, you are on your own. 
+
 ## Gentoo Linux
 
 ### GCC and binutils
