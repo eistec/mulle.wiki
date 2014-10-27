@@ -1,67 +1,18 @@
-# Installing a cross toolchain
-## Ubuntu
-See https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded
+First, install a toolchain. This is described at [Installing-toolchain-(GCC)](Installing-toolchain-(GCC))
 
-This should be all that is needed for a cross toolchain (untested):
+The next step is to connect the Mulle board to your development machine.
 
-    sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
-    sudo apt-get update
-    sudo apt-get install gcc-arm-none-eabi
-
-## Gentoo
-
-    emerge crossdev
-    crossdev -t arm-none-eabi -s4
-
-In order to get a complete thumb2 newlib with proper softfloat support it is necessary to modify the default multilib specification of gcc. 
-Place the following patch in `/etc/portage/patches/cross-arm-none-eabi/gcc/`
-
-https://raw.githubusercontent.com/eistec/mulle/develop/toolchain/arm-none-eabi-gcc-cortex-multilib.patch
-
-# Installing OpenOCD
-
-## Ubuntu
-
-OpenOCD is available in the Ubuntu repositories. Open a terminal and type:
-
-    sudo apt-get install openocd
-
-## Gentoo
-
-OpenOCD is available in the Gentoo repositories as `dev-embedded/openocd`, it is only available in the unstable arch. Add `dev-embedded/openocd` to `package.keywords` and make sure the `ftdi` USE flag is enabled.
-
-    mkdir -p /etc/portage/package.keywords
-    mkdir -p /etc/portage/package.use
-    echo "dev-embedded/openocd" >> /etc/portage/package.keywords/openocd
-    echo "dev-embedded/openocd ftdi" >> /etc/portage/package.use/openocd
-    emerge -av openocd
-
-# Installing GDB
-
-## Ubuntu
-
-Install arm-none-eabi-gdb from the cross toolchain PPA (Follow the instructions above)
-
-    sudo apt-get install gdb-arm-none-eabi
-
-## Gentoo
-
-Either build a multitarget gdb binary with `USE=multitarget` or install arm-none-eabi-gdb using crossdev
-
-    [follow the instructions above to build a cross toolchain]
-    emerge -av cross-arm-none-eabi/gdb
-
-# Connecting the Mulle
+## Connecting the Mulle
 
 The Mulle should be placed in the Mulle expansion socket on the programming board. The ends of the connector is marked with the pin numbers on both the Mulle and the programmer board. If the Mulle is inserted the wrong way the pinout is designed so that the reset signal will be kept asserted on the Mulle to avoid accidental shorts.
 
-## Power through USB
+### Power through USB
 
 Connect a jumper over the pins VUSB and VCHR near the USB connector on the programmer board, as shown below:
 
 ![VUSB jumper position](https://raw.githubusercontent.com/eistec/mulle/develop/wiki-images/programmer-board-vusb-vchr.jpg)
 
-# Using the Mulle files
+## Using the Mulle files
 
 The Github repository contains configuration files for OpenOCD and GDB as well as code examples for getting up and running with Mulle development.
 
@@ -69,13 +20,13 @@ Download the files to the local machine using Git:
 
     git clone https://github.com/eistec/mulle.git
 
-# Building a simple LED blinker
+## Building a simple LED blinker
 
 A simple test program is found in `mulle/minimal/leds/`
 
 *TODO: Makefile and instructions*
 
-# Running the LED blinker
+## Running the LED blinker
 
 WIP, just some quick reminders
 
@@ -108,13 +59,13 @@ In the GDB window:
 
 See also: http://www.stanford.edu/class/cs107/other/gdbrefcard.pdf
 
-# Using GDB to step through a program
+## Using GDB to step through a program
 
-# Building a more complex program (Contiki examples)
+## Building a more complex program (Contiki examples)
 
 The Mulle platform is not (yet!, 2014-06-10) part of the official Contiki distribution, therefore we need to download Eistec's own Mulle fork of Contiki. The Eistec repository is located at https://github.com/eistec/contiki
 
-## Downloading the Contiki sources
+### Downloading the Contiki sources
 
 First, download the sources:
 
@@ -130,7 +81,7 @@ the clone might already have a copy of the correct branch, the following error c
 
     fatal: A branch named 'mulle-2-7' already exists.
 
-## Building the example
+### Building the example
 
 We will build a simple example that polls the accelerometer on the Mulle board and prints the raw values to the serial port terminal.
 
@@ -153,7 +104,7 @@ If all has gone well, near the end we will see a summary of the size of the buil
            33216 bytes in ROM
             3136 bytes in RAM
 
-## Uploading the binary to the target
+### Uploading the binary to the target
 
 Once we have a binary we need a way to copy it from our development system to the Mulle board.
 
@@ -169,7 +120,7 @@ The Makefile will start GDB, connect to the default OpenOCD port, reset the targ
 
 After the upload is finished the target needs to be reset again, type `mon reset halt`, followed by `c`, at the GDB prompt.
 
-# Reading serial port debug output using minicom
+## Reading serial port debug output using minicom
 
 Minicom is a serial terminal program that can be used to view the output from the serial port (UART) on the Mulle.
 
