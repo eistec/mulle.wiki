@@ -1,4 +1,3 @@
-# Installing a cross toolchain
 ## Ubuntu trusty 14.04 LTS 
 ### GCC and binutils
 See also https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded
