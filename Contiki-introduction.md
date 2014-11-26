@@ -32,3 +32,30 @@ In order to work with the Mulle, we need to switch to the correct branch (see an
     $ cd contiki
     $ git checkout -t origin/mulle-master
 
+### Building the example
+
+We will build a simple example that polls the accelerometer on the Mulle board and prints the raw values to the serial port terminal.
+
+First, find the example code:
+
+    cd examples/lis3dh-poll
+
+Tell the Contiki build system that we want to build for the Mulle platform:
+
+    make TARGET=mulle savetarget
+
+The above command will save the target as the default for the current project (directory), we will need to do the same thing in every example before we build them for the first time.
+
+Tell the Contiki build system which Mulle device you are building for (there are currently, 2014-11-26, two different hardware revisions of the Mulle board, by supplying a serial number to the build system, we can ensure that the correct version of the code will be built)
+
+    export MULLE_BOARD_SERIAL_NUMBER=234
+
+Now we are ready to compile the code:
+
+    make
+
+If all has gone well, near the end we will see a summary of the size of the built binary:
+
+           33216 bytes in ROM
+            3136 bytes in RAM
+
