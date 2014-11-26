@@ -1,5 +1,7 @@
 The Mulle programmer board provides pin headers for all pins on the expansion port, as well as an on board JTAG programmer for flashing the Mulle.
 
+For more information on connecting the hardware, see [[Connecting the hardware]]
+
 ## Overview
 
 ![Programmer v0.70 description](https://raw.githubusercontent.com/eistec/mulle/develop/wiki-images/Programmer-v0.70-description.png)
