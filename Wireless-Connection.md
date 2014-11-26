@@ -16,7 +16,7 @@ Next we need to build a program that can set up the point to point device on the
 
 Start the program using `sudo` since we need to modify routing tables and create new virtual network devices.
 
-    ./tunslip6 -t tun1 -B 115200 -s /dev/ttyUSB0 fdfd::ff/64
+    $ sudo ./tunslip6 -t tun1 -B 115200 -s /dev/ttyUSB0 fdfd::ff/64
 
 The ttyUSB0 device number might change depending on other USB devices connected at the same time.
 
@@ -24,13 +24,13 @@ If everything is working correctly it should be possible to ping both the comput
 
 Ping the local interface:
 
-    ping6 fdfd::ff
+    $ ping6 fdfd::ff
 
 After a few seconds, press ctrl+c to exit. If there are no replies then the tunslip6 application is not working properly.
 
 Ping the border router:
 
-    ping6 fdfd::1
+    $ ping6 fdfd::1
 
 The  border router application is built with hard-coded address `fdfd::1`. For normal applications (sensor nodes), each Mulle has its own unique address, the address is printed to the serial port during start up, but it may also be seen from the border router's web interface.
 
