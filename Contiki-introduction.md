@@ -86,3 +86,5 @@ In order to see the output from your program, we need to open a terminal connect
     make term PORT=/dev/ttyUSB0
 
 Replace ttyUSB0 with ttyUSB2 or something else if you are running several programmer boards connected at the same time to specify which board to connect to.
+
+Remember, the jumpers on the TX/RX pins (JP8) on the programming board must be connected in order to connect the Mulle UART pins to the Programmer board's USB chip.
