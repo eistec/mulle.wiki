@@ -1,5 +1,9 @@
 This page explains how to download a Mulle version of Contiki, compile a simple demo program and run it on the Mulle.
 
+## Introduction
+
+The Mulle platform is not (yet!, 2014-06-10) part of the official Contiki distribution, therefore we need to download Eistec's own Mulle fork of Contiki. The Eistec repository is located at https://github.com/eistec/contiki
+
 ## Prerequisites
 
  - Computer running Linux (Ubuntu 14.04 recommended) with a proper arm-none-eabi toolchain, see [[Installing toolchain (GCC)]].
