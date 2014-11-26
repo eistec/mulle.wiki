@@ -29,4 +29,4 @@ Contiki 2.7 with the K60 CPU and Mulle platform added. This is basically working
 Current development version of Contiki-3.x with K60 CPU and Mulle platform added. This is used by Arrowhead T1.8 Generation 2 demo. Use this for new development.
 
 #### `mulle-master-upstream`
-This is what we are trying to get merged into Contiki upstream in order to make the Mulle an official platform of Contiki. See the pull request at https://github.com/contiki-os/contiki/pull/776. Do not use for any new development, this branch will be rebased and squashed and otherwise messed up during the pull request lifetime.
+This is what we are trying to get merged into Contiki upstream in order to make the Mulle an official platform of Contiki. See the pull request at https://github.com/contiki-os/contiki/pull/776. Do not use this as a base for any application development, this branch will be rebased and squashed and otherwise messed up during the pull request lifetime.
