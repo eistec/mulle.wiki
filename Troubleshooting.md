@@ -15,7 +15,9 @@ Missing toolchain, see [[Installing toolchain (GCC)]]
 Clang is not installed, switch to using GCC:
 
     unset BUILD_WITH_CLANG
+
 or
+
     export BUILD_WITH_CLANG=0
 
 or install Clang:
