@@ -35,6 +35,8 @@ In order to work with the Mulle, we need to switch to the correct branch (see an
 
     $ cd contiki
     $ git checkout -t origin/mulle-master
+    Branch mulle-master set up to track remote branch mulle-master from origin.
+    Switched to a new branch 'mulle-master'
 
 ### Building the example
 
@@ -63,3 +65,16 @@ If all has gone well, near the end we will see a summary of the size of the buil
            33216 bytes in ROM
             3136 bytes in RAM
 
+## Uploading the binary
+
+In order to run the program, we need to write it to the Mulle device.
+
+First, tell the Contiki build system what programmer device to use:
+
+    export PROGRAMMER_SERIAL=123
+
+replace 123 with the number on the white sticker on the programmer board.
+
+Then we can upload the binary to the board:
+
+    make flash PROGRAMMER_SERIAL=123
