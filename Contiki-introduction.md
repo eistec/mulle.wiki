@@ -2,7 +2,7 @@ This page explains how to download a Mulle version of Contiki, compile a simple 
 
 ## Introduction
 
-The Mulle platform is not (yet!, 2014-06-10) part of the official Contiki distribution, therefore we need to download Eistec's own Mulle fork of Contiki. The Eistec repository is located at https://github.com/eistec/contiki
+The Mulle platform is not (yet!, 2014-11-26) part of the official Contiki distribution, therefore we need to download Eistec's own Mulle fork of Contiki. The Eistec repository is located at https://github.com/eistec/contiki
 
 ## Prerequisites
 
