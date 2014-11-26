@@ -2,17 +2,17 @@ The RPL border router acts as the gateway between the Mulle network and the rest
 
 First build and load the rpl-border-router example:
 
-    cd path/to/contiki-mulle/examples/ipv6/rpl-border-router
-    make TARGET=mulle savetarget
-    make
-    make upload
+    $ cd path/to/contiki-mulle/examples/ipv6/rpl-border-router
+    $ make TARGET=mulle savetarget
+    $ make
+    $ make upload
 
 Exit GDB, then reset the border router board using the button on the programmer board to start the RPL Border Router.
 
 Next we need to build a program that can set up the point to point device on the Linux side and communicate with the border router using the SLIP protocol
 
-    cd path/to/contiki-mulle/tools
-    make tunslip6
+    $ cd path/to/contiki-mulle/tools
+    $ make tunslip6
 
 Start the program using `sudo` since we need to modify routing tables and create new virtual network devices.
 
