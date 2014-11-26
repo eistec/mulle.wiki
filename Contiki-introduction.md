@@ -38,7 +38,7 @@ In order to work with the Mulle, we need to switch to the correct branch (see an
     Branch mulle-master set up to track remote branch mulle-master from origin.
     Switched to a new branch 'mulle-master'
 
-### Building the example
+## Building an example application
 
 We will build a simple example that polls the accelerometer on the Mulle board and prints the raw values to the serial port terminal.
 
