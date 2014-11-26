@@ -77,4 +77,4 @@ replace 123 with the number on the white sticker on the programmer board.
 
 Then we can upload the binary to the board:
 
-    make flash PROGRAMMER_SERIAL=123
+    make flash
