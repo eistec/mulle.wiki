@@ -78,3 +78,11 @@ replace 123 with the number on the white sticker on the programmer board.
 Then we can upload the binary to the board:
 
     make flash
+
+## Communicating with the Mulle debug terminal
+
+In order to see the output from your program, we need to open a terminal connection to the Mulle. This can be done using any serial terminal software, such as minicom or pyterm, or using Contiki's `serialdump` utility:
+
+    make term PORT=/dev/ttyUSB0
+
+Replace ttyUSB0 with ttyUSB2 or something else if you are running several programmer boards connected at the same time to specify which board to connect to.
