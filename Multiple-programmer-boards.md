@@ -6,8 +6,9 @@ to connect to the programmer board with serial number 147. The serial number is 
 
 **Note**: It is not possible to distinguish the Mulle device by its serial number when connected via the programmer board, only the programmer boards' serial numbers themselves.
 
-Currently, it is not possible to have more than one OpenOCD process running at the same time using the Mulle configuration file, there are errors when starting ("Address already in use" or similar error messages indicating that the port number needs to be changed).
+In order to run multiple OpenOCD instances simultaneously, you must change the port(s) that openocd is using, otherwise errors such as "Address already in use" or similar messages will appear when starting OpenOCD indicating that the port number needs to be changed.
 
-It can still be useful to have more than one Mulle programmer connected in order to be able to debug one of the connected boards while powering the other board. For example, running the rpl-border-router on one board and running a sensor application being debugged on another board.
+To change the port, if running OpenOCD from the Contiki `make` system: set the GDB_PORT environment variable to a unique number in the interval 1024 <= GDB_PORT <= 65535.
+if running OpenOCD manually from the command line: add `-c 'tcl_port 0' -c 'telnet_port 0' -c 'gdb_port $GDB_PORT'` to the command line. Replace `$GDB_PORT` with a unique port number.
 
-TODO: Information on how to run more than one openocd process in parallel without "port already in use" errors.
+Note that it is not necessary to keep an `openocd` process running in order to use the UART. For example, running the rpl-border-router on one board and running a sensor application being debugged on another board.
