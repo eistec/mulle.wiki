@@ -8,7 +8,7 @@ Some environment variables are used to adjust the behaviour of the build system 
  - `PROGRAMMER_VERSION` - Less specific than `PROGRAMMER_SERIAL`, only tell which version of the programmer board you are using, but still match any serial number (`PROGRAMMER_SERIAL='*'`).
  - `CPU_PART` - The specific CPU module used when linking, there must exist a linker script for this specific CPU part in the `cpu/arm/k60/ldscripts/` directory.
  - `V` - When set to 1: display all Makefile commands as they are executed, otherwise, display only simplified commands (e.g. ` CC    contiki-main.c`).
- - `DEBUG` - CFLAGS extra parameters for debugging, default: "-g3 -gdwarf-4", see GCC manual.
+ - `DEBUG` - CFLAGS extra parameters for debugging, default: `-g3 -gdwarf-4`, see GCC manual.
  - `OPTI` - optimization level (`-O*`), default: 0, possible values: 0,1,2,3,4,s,fast, see GCC manual for details.
 
 ## Environment variables affecting the debug/flash commands
