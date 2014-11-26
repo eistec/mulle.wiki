@@ -43,31 +43,8 @@ The button SW1 (RESET) is used to manually reset the connected Mulle.
 
 Note: On some programming boards (serial numbers 1xx), RESET will be held down by the USB interface when the board is connected to a USB port until OpenOCD is started for the first time. After starting OpenOCD once, the RESET signal will be released. A workaround (if working with the Contiki sources) is to perform a JTAG reset using `make reset` in the project directory.
 
-## Prerequisites
-
-* USB cable
-* OpenOCD v0.7.0 or later, configured with (at least) `--enable-ftdi`
-* GDB for the correct platform (`arm-none-eabi` for Mulle), or a multitarget GDB (`--enable-targets=all`)
-
-(The programmer has been tested with openocd-0.7.0 and gdb-7.7, both arm-none-eabi and multitarget)
-
-## Usage
-
-Quick outline:
-
-1. Start OpenOCD
-2. Use GDB to connect to the OpenOCD server
-3. Load the binary via GDB's `load` command
-4. Run/debug/whatever using GDB
-
 ### Powering the JTAG interface
 
 The JTAG interface on the Programmer board takes its power from the Programmer board's own 3.3V power supply, which in turn is powered from the VCHR supply. VCHR should not exceed 5.5V, both for the Mulle and for the programmer board, but anything from 3.6V and up is OK.
 
 The most straightforward way to power the programmer is by placing a jumper between the VUSB and VCHR pins close to the USB connector. VUSB is normally around 5V when powered from a computer and can provide up to 500mA of current.
-
-### Using the programmer board for programming a Mulle using the Mulle expansion port connector
-
-
-### Using the programmer board for programming an external device using the Cortex Debug connector
-
