@@ -1,6 +1,29 @@
-## Summary
-
 The Mulle programmer board provides pin headers for all pins on the expansion port, as well as an on board JTAG programmer for flashing the Mulle.
+
+## Overview
+
+![Programmer v0.70 description](https://raw.githubusercontent.com/eistec/mulle/develop/wiki-images/Programmer-v0.70-description.png)
+([Click here for a PDF of the above image](http://www.eistec.se/downloads/Programmer-v0.70-description.pdf))
+
+The programmer board consists of a Mulle socket, a USB port, a UART+JTAG USB interface chip, a reset button, three status LEDs and a number of pin headers.
+
+The USB port is used to provide power to the Mulle as well as a JTAG interface for the developer.
+
+### LEDs
+
+The LEDs indicate the following:
+
+ - LED1: USB +5V is available as VUSB
+ - LED2: Hardware reset on the Mulle is currently being asserted.
+ - LED3: Mulle VBAT is powered.
+
+### Jumpers
+
+The jumpers JP7, JP8 near the top of the board are used for connecting the Mulle to the USB interface.
+
+ - JP7: Connect a jumper between VUSB and VCHR to provide VCHR to the Mulle. 
+
+The 
 
 ## Prerequisites
 
