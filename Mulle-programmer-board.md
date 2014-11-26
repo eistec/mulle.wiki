@@ -9,6 +9,8 @@ The programmer board consists of a Mulle socket, a USB port, a UART+JTAG USB int
 
 The USB port is used to provide power to the Mulle as well as a JTAG interface for the developer.
 
+Note: The reset button (SW1) and reset LED (LED2) is located in the lower right corner of the board on some revisions of the board (serial numbers 1xx)
+
 ### LEDs
 
 The LEDs indicate the following:
@@ -17,13 +19,29 @@ The LEDs indicate the following:
  - LED2: Hardware reset on the Mulle is currently being asserted.
  - LED3: Mulle VBAT is powered.
 
+Note: If the program flash of the connected Mulle device does not contain any executable code, LED2 will glow softly (actually pulsing at a high frequency because of repeated hardware resets triggered by the Mulle itself).
+
 ### Jumpers
 
 The jumpers JP7, JP8 near the top of the board are used for connecting the Mulle to the USB interface.
 
- - JP7: Connect a jumper between VUSB and VCHR to provide VCHR to the Mulle. 
+ - JP7: Connect a jumper vertically between VUSB and VCHR to provide VCHR to the Mulle. 
+ - JP8: Connect two jumpers horizontally between PTC4/TX and USB UART RX, and PTC3/RX and USB UART TX to connect Mulle UART1 to the USB interface. 
 
-The 
+Technical note: The UART interface is connected to interface 1 on the FTDI chip, the JTAG is located on interface 2.
+
+### Pin headers
+
+The pin headers JP2,3,5,6 offer access to the Mulle expansion port pins.
+
+ - JP2, JP3: Each expansion port pin, in the same order as in the expansion port.
+ - JP5, JP6: Power pins. 3V3 on JP6 is powered by the programmer board on-board 3.3 V regulator, VSEC is powered by the Mulle VSEC 3.3 V regulator.
+
+### Reset
+
+The button SW1 (RESET) is used to manually reset the connected Mulle.
+
+Note: On some programming boards (serial numbers 1xx), RESET will be held down by the USB interface when the board is connected to a USB port until OpenOCD is started for the first time. After starting OpenOCD once, the RESET signal will be released. A workaround (if working with the Contiki sources) is to perform a JTAG reset using `make reset` in the project directory.
 
 ## Prerequisites
 
