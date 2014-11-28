@@ -1,4 +1,6 @@
-## [[Home]]
+# [[Home]]
+
+## Introduction
 
  - [[Mulle system overview]]
 
