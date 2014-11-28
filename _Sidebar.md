@@ -1,5 +1,7 @@
 ## [[Home]]
 
+ - [[Mulle system overview]]
+
 ## Guides
 
  - [[Installing toolchain (GCC)]]
@@ -19,7 +21,6 @@
 
 ## Hardware reference
 
- - [[Mulle full system overview]]
  - [[Mulle board overview]]
  - [[Gateway overview]]
  - [[Development tools]]
