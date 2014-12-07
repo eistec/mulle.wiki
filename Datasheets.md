@@ -33,3 +33,9 @@ The first prototype batch used revision 1.4 (4N30D) MCU silicon, MK60DN256ZVLL10
  - [Data sheet](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00274221.pdf)
  - [Errata sheet](http://www.st.com/st-web-ui/static/active/en/fragment/legal/statements/disclaimer/disclaimer_errata.pdf)
  - [Vendor page](http://www.st.com/web/catalog/sense_power/FM89/SC444/PF250725?icmp=pf250725_pron_pr_feb2014)
+
+## Programmer board
+
+### FTDI FT2232H Dual USB serial interface
+
+Channel 0 is used as a UART interface, channel 1 is used for JTAG.
