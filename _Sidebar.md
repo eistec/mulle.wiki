@@ -22,10 +22,9 @@
    - [[Gateway configuration]]
 
 ## Hardware reference
-
  - [[Mulle board overview]]
-    - [[Technical specifications]]
  - [[Gateway overview]]
  - [[Development tools]]
    - [[Mulle programmer board]]
    - [[Current measurement add-on]]
+ - [[Datasheets and technical references]]
