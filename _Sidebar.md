@@ -24,6 +24,7 @@
 ## Hardware reference
 
  - [[Mulle board overview]]
+    - [[Technical specifications]]
  - [[Gateway overview]]
  - [[Development tools]]
    - [[Mulle programmer board]]
