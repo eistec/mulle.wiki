@@ -27,4 +27,4 @@
  - [[Development tools]]
    - [[Mulle programmer board]]
    - [[Current measurement add-on]]
- - [[Datasheets and technical references]]
+ - [[Datasheets]]
