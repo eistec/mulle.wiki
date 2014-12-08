@@ -17,6 +17,9 @@
 
  - [[Environment variables]]
  - [[Git repositories]]
+ - Operating systems
+   - [[Contiki]]
+   - [[RIOT]]
  - [[Gateway device]]
    - [[Gateway installation]]
    - [[Gateway configuration]]
