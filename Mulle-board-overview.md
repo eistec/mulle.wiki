@@ -18,7 +18,7 @@ The AT86RF212 that was used in the legacy Mulle v6.2 has been replaced with a ne
 
 Connection:
  - SPI bus 0, (CPOL=0, CPHA=0)
- - Chip select active low, SPI0_PCS1
+ - Chip select active low, SPI0_PCS1 (PTD4)
 
 #### Micron M25P16 16Mb Serial NOR Flash Memory
 
@@ -26,7 +26,7 @@ This memory is used for Contiki's CFS file system, for storing configuration and
 
 Connection:
  - SPI bus 0, (CPOL=1, CPHA=1) or (CPOL=0, CPHA=0)
- - Chip select active low, SPI0_PCS2
+ - Chip select active low, SPI0_PCS2 (PTD5)
 
 #### FM25L04B 4 Kb Serial F-RAM
 
@@ -34,7 +34,7 @@ This smaller memory is more resilient to multiple writes and is used for storing
 
 Connection:
  - SPI bus 0, (CPOL=1, CPHA=1) or (CPOL=0, CPHA=0)
- - Chip select active low, SPI0_PCS3
+ - Chip select active low, SPI0_PCS3 (PTD6)
 
 #### LIS3DH MEMS Accelerometer
 
@@ -42,4 +42,4 @@ This is a basic 3-axis MEMS accelerometer sensor. It also has a built in tempera
 
 Connection:
  - SPI bus 0, (CPOL=1, CPHA=1)
- - Chip select active low, SPI0_PCS0
+ - Chip select active low, SPI0_PCS0 (PTD0)
