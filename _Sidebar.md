@@ -11,6 +11,8 @@
  - [[Contiki introduction]]
  - [[Debugging]]
  - [[Wireless connection]]
+ - Advanced setups
+   - [[Routing traffic between LAN and 6LoWPAN]]
  - [[Troubleshooting]]
 
 ## Software reference
