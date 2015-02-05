@@ -53,4 +53,4 @@ Either build a multitarget gdb binary with `USE=multitarget` or install arm-none
 
 ## Mac
 
-Homebrew scripts are available at XXX FIXME XXX
+Homebrew scripts are available at https://github.com/eistec/mulle/tree/develop/toolchain/homebrew
