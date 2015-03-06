@@ -34,6 +34,10 @@ The first prototype batch used revision 1.4 (4N30D) MCU silicon, MK60DN256ZVLL10
  - [Errata sheet](http://www.st.com/st-web-ui/static/active/en/fragment/legal/statements/disclaimer/disclaimer_errata.pdf)
  - [Vendor page](http://www.st.com/web/catalog/sense_power/FM89/SC444/PF250725?icmp=pf250725_pron_pr_feb2014)
 
+#### MIC9409x PMIC
+
+ - [Data sheet](http://www.micrel.com/_PDF/mic9409x.pdf)
+
 ## Programmer board
 
 ### FTDI FT2232H Dual USB serial interface
