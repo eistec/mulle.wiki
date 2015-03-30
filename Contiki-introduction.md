@@ -54,7 +54,7 @@ The above command will save the target as the default for the current project (d
 
 Tell the Contiki build system which Mulle device you are building for (there are currently, 2014-11-26, two different hardware revisions of the Mulle board, by supplying a serial number to the build system, we can ensure that the correct version of the code will be built)
 
-    export MULLE_BOARD_SERIAL_NUMBER=234
+    export MULLE_SERIAL=234
 
 Now we are ready to compile the code:
 
