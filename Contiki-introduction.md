@@ -83,8 +83,8 @@ Then we can upload the binary to the board:
 
 In order to see the output from your program, we need to open a terminal connection to the Mulle. This can be done using any serial terminal software, such as minicom or pyterm, or using Contiki's `serialdump` utility:
 
-    make term PORT=/dev/ttyUSB0
+    make term PROGRAMMER_SERIAL=123
 
-Replace ttyUSB0 with ttyUSB2 or something else if you are running several programmer boards connected at the same time to specify which board to connect to.
+`PROGRAMMER_SERIAL=xxx` is only necessary if you have more than one programming board connected. Replace `123` with your programming board serial number to specify which board to connect to.
 
 Remember, the jumpers on the TX/RX pins (JP8) on the programming board must be connected in order to connect the Mulle UART pins to the Programmer board's USB chip.
