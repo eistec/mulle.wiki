@@ -14,6 +14,9 @@ First build and load the rpl-border-router example:
     $ make
     $ make flash
 
+If you need to restart the Mulle, issue the following command:
+    $ make reset
+
 ### Local configuration
 
 Next we need to build a program that can set up the point to point device on the Linux side and communicate with the border router using the SLIP protocol
