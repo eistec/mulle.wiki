@@ -12,6 +12,7 @@
  - [[Debugging]]
  - [[Wireless connection]]
    - [[OMA-LWM2M]]
+   - [[IPSO Smart Objects]]
  - Advanced setups
    - [[Routing traffic between LAN and 6LoWPAN]]
  - [[Troubleshooting]]
