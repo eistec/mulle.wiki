@@ -15,6 +15,7 @@ First build and load the rpl-border-router example:
     $ make flash
 
 If you need to restart the Mulle, issue the following command:
+
     $ make reset
 
 ### Local configuration
