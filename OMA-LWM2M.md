@@ -14,3 +14,5 @@ When testing, your device should show up in leshan's web interface. However, sin
 
 ### LWM2M Contiki resources
 The minimal set of resources needed are...
+
+[http://openmobilealliance.org/about-oma/work-program/m2m-enablers/ OMA]
