@@ -11,6 +11,7 @@
  - [[Contiki introduction]]
  - [[Debugging]]
  - [[Wireless connection]]
+   - [[OMA-LWM2M]]
  - Advanced setups
    - [[Routing traffic between LAN and 6LoWPAN]]
  - [[Troubleshooting]]
