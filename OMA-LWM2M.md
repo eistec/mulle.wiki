@@ -1,0 +1,1 @@
+This page provides instructions for using OMA LWM2M on Contiki.
