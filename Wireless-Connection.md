@@ -93,3 +93,7 @@ Find the address of the node, it should begin with `fdfd::` (not `fe80::`)
 Type `coap://[fdfd::node:address:goes:here]` into the address bar in Firefox. It should show the Copper user interface for accessing CoAP resources.
 
 Press Discover to see which resources are available at the remote node.
+
+### Using OMA LWM2M for Contiki on the Mulle ###
+
+https://github.com/eistec/mulle/wiki/OMA-LWM2M
