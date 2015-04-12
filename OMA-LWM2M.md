@@ -1,4 +1,4 @@
-This page provides instructions for using OMA LWM2M on Contiki.
+This page provides instructions for using OMA LWM2M on Contiki. See also http://openmobilealliance.org/about-oma/work-program/m2m-enablers/
 
 More information on the software status as available at http://sm-pc777.sm.ltu.se/~jens and here http://sm-pc777.sm.ltu.se/~jens/Contiki-LWM2M.pdf
 
@@ -14,5 +14,3 @@ When testing, your device should show up in leshan's web interface. However, sin
 
 ### LWM2M Contiki resources
 The minimal set of resources needed are...
-
-[[http://openmobilealliance.org/about-oma/work-program/m2m-enablers/] OMA]
