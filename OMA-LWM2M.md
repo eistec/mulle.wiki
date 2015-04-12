@@ -10,7 +10,9 @@ Then add a configuration (more text to be added...)
 ### Contiki Resource Directory client
 In the next step, add the RD client to your Contiki project.
 
-When testing, your device should show up in leshan's web interface. However, since no LWM2M resources have been added we cannot actually access the Mulle.
+When testing, your device should show up in leshan's web interface. 
+
+However, since no LWM2M resources have been added we cannot actually access the Mulle.
 
 ### LWM2M Contiki resources
 The minimal set of resources needed are...
