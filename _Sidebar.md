@@ -11,6 +11,7 @@
  - [[Contiki introduction]]
  - [[Debugging]]
  - [[Wireless connection]]
+   - [[Resource-Directory-client]]
    - [[OMA-LWM2M]]
    - [[IPSO Smart Objects]]
  - Advanced setups
