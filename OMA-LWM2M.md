@@ -16,3 +16,6 @@ However, since no LWM2M resources have been added we cannot actually access the 
 
 ### LWM2M Contiki resources
 The minimal set of resources needed are...
+
+### IPSO Smart Objects Contiki resources
+The newest verswion of leshan supports IPSO Smart Objects. To enable the provied IPSO objects, just add the corresponding resource file in ipso_init() and register it in rd_client.c
