@@ -97,3 +97,6 @@ Press Discover to see which resources are available at the remote node.
 ### Using OMA LWM2M for Contiki on the Mulle ###
 
 https://github.com/eistec/mulle/wiki/OMA-LWM2M
+
+### RD Client ###
+https://github.com/eistec/mulle/wiki/Resource-Directory-client
