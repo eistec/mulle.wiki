@@ -4,11 +4,11 @@ This is a work in progress. Send questions to joakim.gebart@eistec.se.
 
 Install Route Advertising Daemon, `radvd`
 
-    sudo apt-get install radvd
+    $ sudo apt-get install radvd
 
 Enable IPv6 forwarding between interfaces
 
-    sysctl -w net.ipv6.conf.all.forwarding=1
+    $ sudo sysctl -w net.ipv6.conf.all.forwarding=1
 
 Persistent across reboots, edit `/etc/sysctl.conf`, uncomment `net.ipv6.conf.all.forwarding=1`
 
