@@ -7,7 +7,7 @@ The RPL border router acts as the gateway between the Mulle network and the rest
 First build and load the rpl-border-router example:
 
     $ export PROGRAMMER_SERIAL=123
-    $ export MULLE_BOARD_SERIAL_NUMBER=234
+    $ export MULLE_SERIAL=234
     $ cd path/to/contiki-mulle/examples/ipv6/rpl-border-router
     $ make clean
     $ make TARGET=mulle savetarget
