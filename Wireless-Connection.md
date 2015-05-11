@@ -16,18 +16,18 @@ First build and load the rpl-border-router example:
 
 If you need to restart the Mulle, issue the following command:
 
-    $ make reset
+    make reset
 
 ### Local configuration
 
 Next we need to build a program that can set up the point to point device on the Linux side and communicate with the border router using the SLIP protocol
 
-    $ cd path/to/contiki-mulle/tools
-    $ make tunslip6
+    cd path/to/contiki-mulle/tools
+    make tunslip6
 
 Start the program using `sudo` since we need to modify routing tables and create new virtual network devices.
 
-    $ sudo ./tunslip6 -t tun1 -B 115200 -s /dev/ttyUSB0 fdfd::ff/64
+    sudo ./tunslip6 -t tun1 -B 115200 -s /dev/ttyUSB0 fdfd::ff/64
 
 The ttyUSB0 device number might change depending on other USB devices connected at the same time.
 
@@ -37,13 +37,13 @@ If everything is working correctly it should be possible to ping both the comput
 
 Ping the local interface:
 
-    $ ping6 fdfd::ff
+    ping6 fdfd::ff
 
 After a few seconds, press ctrl+c to exit. If there are no replies then the tunslip6 application is not working properly.
 
 Ping the border router:
 
-    $ ping6 fdfd::1
+    ping6 fdfd::1
 
 The  border router application is built with hard-coded address `fdfd::1`. For normal applications (sensor nodes), each Mulle has its own unique address, the address is printed to the serial port during start up, but it may also be seen from the border router's web interface.
 
@@ -70,12 +70,12 @@ The border router application uses the LEDs to signal status. The red LED will t
 
 An example of a wireless node application can be found in the `examples/er-rest-example` directory within the Contiki sources.
 
-    $ export PROGRAMMER_SERIAL=123
-    $ export MULLE_BOARD_SERIAL_NUMBER=234
-    $ cd path/to/contiki-mulle/examples/er-rest-example
-    $ make TARGET=mulle savetarget
-    $ make
-    $ make flash FILENAME=er-example-server.mulle
+    export PROGRAMMER_SERIAL=123
+    export MULLE_BOARD_SERIAL_NUMBER=234
+    cd path/to/contiki-mulle/examples/er-rest-example
+    make TARGET=mulle savetarget
+    make
+    make flash FILENAME=er-example-server.mulle
 
 Note: You possibly have two programmer boards connected at this point, make sure you are using the correct programmer serial here in order to avoid accidentally flashing over the border router Mulle we programmed earlier.
 
