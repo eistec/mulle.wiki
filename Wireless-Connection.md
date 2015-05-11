@@ -71,7 +71,7 @@ The border router application uses the LEDs to signal status. The red LED will t
 An example of a wireless node application can be found in the `examples/er-rest-example` directory within the Contiki sources.
 
     export PROGRAMMER_SERIAL=123
-    export MULLE_BOARD_SERIAL_NUMBER=234
+    export MULLE_SERIAL=234
     cd path/to/contiki-mulle/examples/er-rest-example
     make TARGET=mulle savetarget
     make
