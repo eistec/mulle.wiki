@@ -16,10 +16,10 @@ First download rd_client.c and rd_client.h and put in the project folder. Add rd
 
 Also increase the uIP send buffer and enable LWM2M in project_conf.h
 
- #define UIP_CONF_BUFFER_SIZE    256
- ...
- // enable OMA LwM2M framework
- #define WITH_OMA_LWM2M  1
+  #define UIP_CONF_BUFFER_SIZE    256
+  ...
+  // enable OMA LwM2M framework
+  #define WITH_OMA_LWM2M  1
 
 When testing, your device should show up in leshan's web interface. 
 
