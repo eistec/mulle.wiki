@@ -32,7 +32,28 @@ When testing, your device should show up in leshan's web interface.
 However, since no LWM2M resources have been added we cannot actually access the Mulle.
 
 ### LWM2M Contiki resources
-The minimal set of resources needed are...
+The minimal set of resources needed are found in my github repo. Download all LWM2M resources and put them in the resources/ folder. Add oma_lwmwm[.c .h] in the project folder.
+
+Include LWM2M in the project main file
+```
+#include "oma_lwm2m.h"
+```
+
+and add oma_lwm2m.c to the Makefile
+```
+PROJECT_SOURCEFILES += slip-bridge.c rd_client.c
+```
+
+Initialize the OMA LWM2M framework with:
+
+```
+ /* Initialize the REST engine. */
+  rest_init_engine();
+
+#if WITH_OMA_LWM2M == 1
+  oma_lwm2m_init();
+#endif
+```
 
 ### IPSO Smart Objects Contiki resources
 The newest version of leshan supports IPSO Smart Objects. To enable the provided IPSO objects, just add the corresponding resource file in ipso_init() and register it in rd_client.c
