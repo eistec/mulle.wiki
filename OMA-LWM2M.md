@@ -10,6 +10,17 @@ Then add a configuration (more text to be added...)
 ### Contiki Resource Directory client
 In the next step, add the RD client to your Contiki project.
 
+First download rd_client.c and rd_client.h and put in the project folder. Add rd_client.c to the source list in the Makefile (the example shows the rpl-border-router project)
+
+ PROJECT_SOURCEFILES += slip-bridge.c rd_client.c
+
+Also increase the uIP send buffer and enable LWM2M in project_conf.h
+
+ #define UIP_CONF_BUFFER_SIZE    256
+ ...
+ // enable OMA LwM2M framework
+ #define WITH_OMA_LWM2M  1
+
 When testing, your device should show up in leshan's web interface. 
 
 However, since no LWM2M resources have been added we cannot actually access the Mulle.
