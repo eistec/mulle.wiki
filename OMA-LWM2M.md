@@ -22,6 +22,11 @@ Also increase the uIP send buffer and enable LWM2M in project_conf.h
 // enable OMA LwM2M framework
 #define WITH_OMA_LWM2M  1
 ```
+
+You must also add the address fdfd::ff/64 to you tun1 interface since the RD client is coded to register there (if you use another IPv6 address line, or modify the server address in rd-client.h).
+```
+sudo ifconfig tun1 inet6 add fdfd::ff/64
+```
 When testing, your device should show up in leshan's web interface. 
 
 However, since no LWM2M resources have been added we cannot actually access the Mulle.
