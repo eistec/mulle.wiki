@@ -1,1 +1,9 @@
-RIOT OS is currently not supported, but there is an ongoing porting effort at [gebart/RIOT](https://github.com/gebart/RIOT)
+Mulle is an official platform of the RIOT operating system. To build a basic example program:
+
+```
+cd examples/hello-world
+export BOARD=mulle
+make
+export PROGRAMMER_SERIAL=My_programmer_serial_number
+make flash
+```
