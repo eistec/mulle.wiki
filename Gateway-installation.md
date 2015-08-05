@@ -60,3 +60,12 @@ Environment="SERVER=0.ubuntu.pool.ntp.org 1.ubuntu.pool.ntp.org 2.ubuntu.pool.nt
 ```
 
 aiccu depends on time-sync.target which in turn depends on ntpdate.service. ntpdate.service depends on network-online.target and will be signalled from NetworkManager when the network comes online, regardless of connection type. The aiccu startup will be delayed until ntpdate has had a chance to contact the time servers.
+
+## Docker
+
+Install Docker:
+
+    sudo apt-get install docker.io
+
+Make sure version 1.5.0 or later is installed for IPv6 support and better armhf support. (Ubuntu 14.04 LTS is too old)
+
