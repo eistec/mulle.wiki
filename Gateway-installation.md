@@ -14,7 +14,7 @@ Alternatively, add the following line to /etc/default/ntpdate:
 ```
 exit 0
 ```
-(This makes /usr/sbin/ntpdate-debian exit without doing anything.)
+(This makes /usr/sbin/ntpdate-debian exit without doing anything. The drawback is that the if-up.d script is buggy and seem to kill off the ntp daemon sometimes after the SixXS/aiccu tunnel comes online.)
 
 Create proper systemd unit files for ntp and ntpdate to ensure that ntpdate succeeds before aiccu thinks it can run.
 
@@ -57,4 +57,4 @@ WantedBy=multi-user.target
 Environment="SERVER=0.ubuntu.pool.ntp.org 1.ubuntu.pool.ntp.org 2.ubuntu.pool.ntp.org 3.ubuntu.pool.ntp.org ntp.ubuntu.com"
 ```
 
-aiccu depends on time-sync.target which in turn depends on ntpdate.service. ntpdate.service depends on network-online.target and will be signalled from NetworkManager when the network comes online, regardless of connection type.
+aiccu depends on time-sync.target which in turn depends on ntpdate.service. ntpdate.service depends on network-online.target and will be signalled from NetworkManager when the network comes online, regardless of connection type. The aiccu startup will be delayed until ntpdate has had a chance to contact the time servers.
