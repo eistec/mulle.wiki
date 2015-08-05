@@ -2,6 +2,8 @@ Some reminders from one installation
 
 ## SixXS
 
+Create an account at https://www.sixxs.net/home/
+
 aiccu needs to have a valid system clock. Devices without RTC battery: run ntpdate before aiccu at boot.
 
 ## Ubuntu 15.04 (systemd)
