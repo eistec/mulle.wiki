@@ -10,4 +10,6 @@ The next step is to connect the Mulle board to your development machine, this is
 
 Finally we need to download the software that we will run on the Mulle, an introduction to Contiki using the Mulle is given at [[Contiki introduction]]
 
-If you do not want to use Contiki and want to just run a simple program on the bare metal hardware, you are on your own, but we do have some resources available in the form of startup code and some configuration files at https://github.com/eistec/mulle.git
+Mulle is also an officially supported hardware platform for [RIOT](https://github.com/RIOT-OS/RIOT).
+
+If you do not want to use Contiki or RIOT and wish to run your program on bare metal hardware, you are on your own, but we do have some resources available in the form of startup code and some configuration files at https://github.com/eistec/mulle.git
