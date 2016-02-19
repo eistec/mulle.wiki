@@ -14,9 +14,8 @@ Install OpenOCD (v0.7.0 is available in Ubuntu 14.04):
     sudo apt-get install openocd
 
 ### GDB
-Install arm-none-eabi-gdb from the cross toolchain PPA (Install GCC according to the instructions above before installing GDB)
 
-    sudo apt-get install gdb-arm-none-eabi
+arm-none-eabi-gdb comes as a part of the arm-none-eabi-gcc toolchain above.
 
 ## Ubuntu utopic 14.10
 
