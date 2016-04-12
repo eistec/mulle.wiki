@@ -60,4 +60,5 @@ Homebrew scripts are available at https://github.com/eistec/mulle/tree/develop/t
      > /etc/apt/sources.list.d/gcc-arm-embedded.list && \
     apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 \
     --recv-keys B4D03348F75E3362B1E1C2A1D1FAA6ECF64D33B0
+    apt-get update
     apt-get install gcc-arm-embedded
