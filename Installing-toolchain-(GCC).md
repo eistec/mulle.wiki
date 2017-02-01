@@ -1,4 +1,4 @@
-## Ubuntu trusty 14.04 LTS 
+## Ubuntu Trusty 14.04 LTS and later
 ### GCC and binutils
 See also https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded
 
@@ -16,10 +16,6 @@ Install OpenOCD (v0.7.0 is available in Ubuntu 14.04):
 ### GDB
 
 arm-none-eabi-gdb comes as a part of the arm-none-eabi-gcc toolchain above.
-
-## Ubuntu utopic 14.10
-
-Currently unsupported, you are on your own. 
 
 ## Gentoo Linux
 
