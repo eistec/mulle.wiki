@@ -4,7 +4,7 @@ See also https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded
 
 The cross GCC is available in a third-part package repository:
 
-    sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
+    sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
     sudo apt-get update
     sudo apt-get install gcc-arm-none-eabi
 
