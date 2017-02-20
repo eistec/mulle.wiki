@@ -1,8 +1,8 @@
 ## Ubuntu Trusty 14.04 LTS and later
 ### GCC and binutils
-See also https://launchpad.net/~terry.guo/+archive/gcc-arm-embedded
+See also https://launchpad.net/gcc-arm-embedded
 
-The cross GCC is available in a third-part package repository:
+The cross GCC is available in a third-party package repository:
 
     sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
     sudo apt-get update
