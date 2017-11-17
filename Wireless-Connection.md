@@ -62,6 +62,9 @@ The RPL border router will show all detected wireless nodes on the page:
     Routes
      fdfd::454e:4628:1340:3700/128 (via fe80::454e:4628:1340:3700) 16711329s
 
+To ping a wireless Mulle, do:
+    ping6 fdfd::454e:4628:1340:3700
+
 ### Status LEDs
 
 The border router application uses the LEDs to signal status. The red LED will toggle every time a radio frame is received. The green LED will toggle on every TX frame.
