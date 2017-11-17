@@ -63,6 +63,7 @@ The RPL border router will show all detected wireless nodes on the page:
      fdfd::454e:4628:1340:3700/128 (via fe80::454e:4628:1340:3700) 16711329s
 
 To ping a wireless Mulle, do:
+
     ping6 fdfd::454e:4628:1340:3700
 
 ### Status LEDs
